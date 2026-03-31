@@ -1,0 +1,42 @@
+body{
+    background-color: aliceblue;
+    color:black;
+    margin:0;
+    padding:0;
+
+}
+header{
+    background-color:aqua;
+    text-align:center;
+    padding: 2px;
+}
+nav{
+    text-align:center;
+    padding: 5px;
+
+}
+nav a{
+    text-decoration:none;
+    margin: 5px;
+    background-color: aquamarine;
+    padding: 10px;
+    border-radius: 25%;
+
+}
+footer {
+    background-color: aqua;
+    text-align:center;
+    color: blue;
+}
+section{
+    text-align: center;
+}
+section h2{
+    color:red;
+}
+section p{
+font-size: 0.5rem;
+}
+#kat{
+    width:40%;
+}
